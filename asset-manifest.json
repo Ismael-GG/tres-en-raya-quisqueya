@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tres-en-raya-quisqueya/static/css/main.30f83819.css",
+    "main.js": "/tres-en-raya-quisqueya/static/js/main.544e1f43.js",
+    "static/js/453.229296e3.chunk.js": "/tres-en-raya-quisqueya/static/js/453.229296e3.chunk.js",
+    "index.html": "/tres-en-raya-quisqueya/index.html",
+    "main.30f83819.css.map": "/tres-en-raya-quisqueya/static/css/main.30f83819.css.map",
+    "main.544e1f43.js.map": "/tres-en-raya-quisqueya/static/js/main.544e1f43.js.map",
+    "453.229296e3.chunk.js.map": "/tres-en-raya-quisqueya/static/js/453.229296e3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30f83819.css",
+    "static/js/main.544e1f43.js"
+  ]
+}
