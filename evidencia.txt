@@ -1,0 +1,15 @@
+EVIDENCIA HISTORIAL - Proyecto Tres en Raya Quisqueya
+Fecha: 23 de abril 2026
+
+1. Creé el proyecto con create-react-app
+2. Implementé el tablero 3x3 con useState
+3. Agregué lógica de turnos Taíno (X) / Caribe (O)
+4. Programé detección de ganador y empate
+5. Añadí botón Reiniciar
+6. Implementé localStorage + useEffect (persistente)
+7. Diseñé CSS con colores de la bandera RD y estilo patriótico
+8. Personalicé mensajes ("¡A darle con merengue!", "¡Viva Quisqueya!")
+9. Probé en navegador y tomé captura
+10. Preparé README y evidencia
+
+¡Proyecto listo para entregar!
